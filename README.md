@@ -113,6 +113,38 @@ Phòng Đánh giá bắt được một lỗi mà phòng Dựng tự đo không 
 
 Đây đúng là lý do đặt luật "người viết không tự duyệt" và "đánh giá tự đo từ nguồn trước". Nếu bỏ chặng chấm, lỗi này chỉ lộ ra vài tuần sau, lúc không ai nhớ vì sao mất dữ liệu.
 
+### Ảnh của lần chạy đó
+
+Bảy ảnh dưới đây chụp trong đúng lần chạy này, theo thứ tự thời gian. Thanh tab đã cắt để không lộ tên các dự án khác.
+
+**1. Tôi gõ một câu, quản lý viết phiếu V-047**
+
+![Tôi gõ việc, quản lý viết phiếu](screenshots/01-anh-go-viec-quan-ly-viet-phieu.png)
+
+**2. Giao phòng Dựng, agent đang chạy**
+
+![Giao phòng Dựng](screenshots/02-giao-phong-dung-dang-chay.png)
+
+**3. Phòng Dựng xong — deploy bản xem trước bị hook chặn**
+
+![Deploy bị chặn](screenshots/03-phong-dung-xong-deploy-bi-chan.png)
+
+**4. Chuyển sang phòng Đánh giá**
+
+![Chuyển sang phòng Đánh giá](screenshots/04-chuyen-sang-phong-danh-gia.png)
+
+**5. Đánh giá chấm 6,5/10 → trả lại phòng Dựng**
+
+![Đánh giá trả lại](screenshots/05-danh-gia-6-5-tra-lai-phong-dung.png)
+
+**6. Phòng Dựng lượt 2 sửa hai lỗi**
+
+![Dựng lượt 2](screenshots/06-phong-dung-luot-2-sua-loi.png)
+
+**7. Lượt 2 xong, chuyển chấm lại — lần này 9/10**
+
+![Chấm lại đạt](screenshots/07-dung-luot-2-xong-cham-lai.png)
+
 ### Số của phòng Đo kiểm
 
 | Phép đo | Kết quả |
